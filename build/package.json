@@ -1,0 +1,25 @@
+{
+	"name": "build",
+	"version": "0.1.0",
+	"type": "module",
+	"bin": {
+		"build": "bin/build.js"
+	},
+	"scripts": {
+		"test": "jest",
+		"deploy:dev": "cdk deploy DevSimpleAwsApiStack --profile personal --context env=dev --color --require-approval any-change",
+		"diff:dev": "cdk diff DevSimpleAwsApiStack --profile personal --context env=dev --color",
+		"deploy:qa": "cdk deploy QaSimpleAwsApiStack --profile personal --context env=qa --color --require-approval any-change",
+		"diff:qa": "cdk diff QaSimpleAwsApiStack --profile personal --context env=qa --color",
+		"deploy:prod": "cdk deploy ProdSimpleAwsApiStack --profile personal --context env=prod --color --require-approval any-change",
+		"diff:prod": "cdk diff ProdSimpleAwsApiStack --profile personal --context env=prod --color"
+	},
+	"devDependencies": {
+		"aws-cdk": "2.1029.2",
+		"tsx": "^4.20.5"
+	},
+	"dependencies": {
+		"aws-cdk-lib": "2.214.0",
+		"constructs": "^10.0.0"
+	}
+}

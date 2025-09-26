@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "app",
+			"path": "../app"
+		},
+		{
+			"name": "build",
+			"path": "../build"
+		}
+	],
+	"settings": {}
+}

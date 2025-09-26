@@ -1,0 +1,18 @@
+{
+	"extends": "../tsconfig.base.json",
+	"compilerOptions": {
+		"noUnusedLocals": false,
+		"noUnusedParameters": false,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": false,
+		"inlineSourceMap": true,
+		"inlineSources": true,
+		"experimentalDecorators": true,
+		"strictPropertyInitialization": false,
+		"typeRoots": ["../node_modules/@types", "./node_modules/@types"],
+		"allowSyntheticDefaultImports": true,
+		"rootDir": ".."
+	},
+	"include": ["**/*", "../shared/**/*"],
+	"exclude": ["node_modules", "cdk.out"]
+}

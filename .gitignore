@@ -137,3 +137,8 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+.github*
+CLAUDE.md
+TODO.md
+*shared-local-instance.db

@@ -1,0 +1,6 @@
+{
+	"watch": [".", "../shared"],
+	"ext": "ts,js,json",
+	"ignore": ["node_modules", "test", "*.test.ts", "*.spec.ts", "coverage"],
+	"exec": "tsx index.ts"
+}
